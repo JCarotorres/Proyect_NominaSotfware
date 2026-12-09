@@ -15,8 +15,8 @@
         <h2>Nómina App</h2>
 
         <ul>
-            <li><a href="#" class="active">Dashboard</a></li>
-            <li><a href="#">Empleados</a></li>
+            <li><a href="#">Dashboard</a></li>
+            <li><a href="#empleados-module" class="active">Empleados</a></li>
             <li><a href="#">Nómina</a></li>
             <li><a href="#">Liquidaciones</a></li>
             <li><a href="#">Reportes</a></li>
@@ -61,9 +61,200 @@
 
             </div>
 
+            <!-- ========================= -->
+            <!-- MODULO EMPLEADOS -->
+            <!-- ========================= -->
+
+            <section id="empleados-module" class="module-container">
+
+                <div class="module-header">
+                    <h2>Gestión de Empleados</h2>
+
+                    <div class="module-actions">
+                        <input type="text" id="buscarEmpleado" placeholder="Buscar empleado...">
+
+                        <button id="btnNuevoEmpleado">
+                            + Nuevo Empleado
+                        </button>
+                    </div>
+                </div>
+
+                <div class="table-container">
+                    <table class="empleados-table">
+
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Documento</th>
+                                <th>Nombre Completo</th>
+                                <th>Cargo</th>
+                                <th>Departamento</th>
+                                <th>Fecha Ingreso</th>
+                                <th>Salario</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="empleadosTableBody">
+
+                            <tr>
+                                <td colspan="9" class="empty-row">Cargando empleados...</td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+                </div>
+
+            </section>
+
         </section>
 
     </main>
+
+    <!-- ========================= -->
+    <!-- MODAL NUEVO EMPLEADO -->
+    <!-- ========================= -->
+
+    <div id="empleadoModal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h2>Nuevo Empleado</h2>
+
+                <span class="close-modal">&times;</span>
+            </div>
+
+            <form id="empleadoForm">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label>Código Empleado</label>
+                        <input
+                            type="text"
+                            id="codigoEmpleado"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Tipo Documento</label>
+
+                        <select id="tipoDocumento">
+                            <option>Cédula</option>
+                            <option>Pasaporte</option>
+                            <option>CE</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Número Documento</label>
+
+                        <input
+                            type="text"
+                            id="numeroDocumento"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nombres</label>
+
+                        <input
+                            type="text"
+                            id="nombres"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Apellidos</label>
+
+                        <input
+                            type="text"
+                            id="apellidos"
+                            required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Correo</label>
+
+                        <input
+                            type="email"
+                            id="correo">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Teléfono</label>
+
+                        <input
+                            type="text"
+                            id="telefono">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Fecha Ingreso</label>
+
+                        <input
+                            type="date"
+                            id="fechaIngreso">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Departamento</label>
+
+                        <select id="departamento">
+                            <option>Tecnología</option>
+                            <option>Administración</option>
+                            <option>Ventas</option>
+                            <option>Contabilidad</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Cargo</label>
+
+                        <input
+                            type="text"
+                            id="cargo">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Salario Base</label>
+
+                        <input
+                            type="number"
+                            id="salario"
+                            min="0"
+                            step="1000">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Estado</label>
+
+                        <select id="estado">
+                            <option>Activo</option>
+                            <option>Inactivo</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-buttons">
+
+                    <button type="submit">
+                        Guardar Empleado
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
 
 </body>
 </html>
