@@ -237,6 +237,21 @@ body {
     color: #3b82f6;
 }
 
+/* ---------- Views (one screen per sidebar section) ---------- */
+
+.view {
+    display: none;
+}
+
+.view.active {
+    display: block;
+    animation: statIn 0.35s ease both;
+}
+
+.placeholder-card p {
+    max-width: 480px;
+}
+
 /* ---------- Module: empleados ---------- */
 
 .module-container {

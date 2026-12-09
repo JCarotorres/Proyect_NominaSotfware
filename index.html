@@ -15,57 +15,67 @@
         <h2>Nómina App</h2>
 
         <ul>
-            <li><a href="#">Dashboard</a></li>
-            <li><a href="#empleados-module" class="active">Empleados</a></li>
-            <li><a href="#">Nómina</a></li>
-            <li><a href="#">Liquidaciones</a></li>
-            <li><a href="#">Reportes</a></li>
-            <li><a href="#">Configuración</a></li>
+            <li><a href="#dashboard" data-view="dashboard" class="active">Dashboard</a></li>
+            <li><a href="#empleados" data-view="empleados">Empleados</a></li>
+            <li><a href="#nomina" data-view="nomina">Nómina</a></li>
+            <li><a href="#liquidaciones" data-view="liquidaciones">Liquidaciones</a></li>
+            <li><a href="#reportes" data-view="reportes">Reportes</a></li>
+            <li><a href="#configuracion" data-view="configuracion">Configuración</a></li>
         </ul>
     </aside>
 
     <main class="main">
 
         <header class="header">
-            <h1>Sistema de Gestión de Nómina</h1>
+            <h1 id="vistaTitulo">Dashboard</h1>
         </header>
 
         <section class="content">
 
-            <div class="card">
-                <h2>Bienvenido</h2>
-                <p>Gestiona empleados, calcula nómina y genera reportes desde un solo lugar.</p>
-            </div>
-
-            <div class="dashboard">
-
-                <div class="stat">
-                    <h3>Total Empleados</h3>
-                    <p>120</p>
-                </div>
-
-                <div class="stat">
-                    <h3>Nóminas Procesadas</h3>
-                    <p>15</p>
-                </div>
-
-                <div class="stat">
-                    <h3>Pendientes</h3>
-                    <p>3</p>
-                </div>
-
-                <div class="stat">
-                    <h3>Reportes</h3>
-                    <p>8</p>
-                </div>
-
-            </div>
-
             <!-- ========================= -->
-            <!-- MODULO EMPLEADOS -->
+            <!-- VISTA DASHBOARD -->
             <!-- ========================= -->
 
-            <section id="empleados-module" class="module-container">
+            <section id="view-dashboard" class="view active">
+
+                <div class="card">
+                    <h2>Bienvenido</h2>
+                    <p>Gestiona empleados, calcula nómina y genera reportes desde un solo lugar.</p>
+                </div>
+
+                <div class="dashboard">
+
+                    <div class="stat">
+                        <h3>Total Empleados</h3>
+                        <p id="statTotalEmpleados">—</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Empleados Activos</h3>
+                        <p id="statEmpleadosActivos">—</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Empleados Inactivos</h3>
+                        <p id="statEmpleadosInactivos">—</p>
+                    </div>
+
+                    <div class="stat">
+                        <h3>Nómina Mensual</h3>
+                        <p id="statNominaMensual">—</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- ========================= -->
+            <!-- VISTA MODULO EMPLEADOS -->
+            <!-- ========================= -->
+
+            <section id="view-empleados" class="view">
+
+                <section id="empleados-module" class="module-container">
 
                 <div class="module-header">
                     <h2>Gestión de Empleados</h2>
@@ -107,6 +117,40 @@
                     </table>
                 </div>
 
+                </section>
+
+            </section>
+
+            <!-- ========================= -->
+            <!-- VISTAS EN CONSTRUCCION -->
+            <!-- ========================= -->
+
+            <section id="view-nomina" class="view">
+                <div class="card placeholder-card">
+                    <h2>Nómina</h2>
+                    <p>Este módulo está en construcción. Próximamente podrás procesar la nómina de tus empleados.</p>
+                </div>
+            </section>
+
+            <section id="view-liquidaciones" class="view">
+                <div class="card placeholder-card">
+                    <h2>Liquidaciones</h2>
+                    <p>Este módulo está en construcción. Próximamente podrás generar liquidaciones de contrato.</p>
+                </div>
+            </section>
+
+            <section id="view-reportes" class="view">
+                <div class="card placeholder-card">
+                    <h2>Reportes</h2>
+                    <p>Este módulo está en construcción. Próximamente podrás generar reportes de nómina.</p>
+                </div>
+            </section>
+
+            <section id="view-configuracion" class="view">
+                <div class="card placeholder-card">
+                    <h2>Configuración</h2>
+                    <p>Este módulo está en construcción. Próximamente podrás ajustar los parámetros del sistema.</p>
+                </div>
             </section>
 
         </section>

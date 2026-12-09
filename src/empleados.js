@@ -1,4 +1,5 @@
 import { supabase } from './supabase.js';
+import { actualizarDashboard } from './dashboard.js';
 
 const tbody = document.getElementById('empleadosTableBody');
 const buscarInput = document.getElementById('buscarEmpleado');
@@ -144,6 +145,7 @@ tbody.addEventListener('click', async (e) => {
       return;
     }
     cargarEmpleados();
+    actualizarDashboard();
   }
 });
 
@@ -183,6 +185,7 @@ form.addEventListener('submit', async (e) => {
 
   cerrarModal();
   cargarEmpleados();
+  actualizarDashboard();
 });
 
 cargarEmpleados();
