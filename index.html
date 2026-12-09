@@ -173,6 +173,14 @@
 
             <form id="empleadoForm">
 
+                <div class="employee-tabs" role="tablist">
+                    <button type="button" class="tab-button active" data-tab="generales">Generales</button>
+                    <button type="button" class="tab-button" data-tab="personales">Personales</button>
+                    <button type="button" class="tab-button" data-tab="laborales">Laborales</button>
+                    <button type="button" class="tab-button" data-tab="novedades">Novedades</button>
+                </div>
+
+                <div class="employee-tab-panel active" data-panel="generales">
                 <div class="form-grid">
 
                     <div class="form-group">
@@ -283,13 +291,43 @@
                     </div>
 
                 </div>
+                </div>
+
+                <div class="employee-tab-panel" data-panel="personales">
+                    <div class="form-grid">
+                        <div class="form-group"><label>Número de hijos</label><input type="number" min="0" value="0"></div>
+                        <div class="form-group"><label>Estado civil</label><select><option>Soltero(a)</option><option>Casado(a)</option><option>Unión libre</option><option>Divorciado(a)</option></select></div>
+                        <div class="form-group"><label>Sexo</label><select><option>Masculino</option><option>Femenino</option><option>Otro</option></select></div>
+                        <div class="form-group"><label>Grupo sanguíneo</label><select><option>O+ Positivo</option><option>O- Negativo</option><option>A+ Positivo</option><option>B+ Positivo</option><option>AB+ Positivo</option></select></div>
+                        <div class="form-group"><label>Estrato social</label><select><option>0 - Cero</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select></div>
+                        <div class="form-group"><label>Escolaridad</label><select><option>Ninguno</option><option>Primaria</option><option>Secundaria</option><option>Técnico</option><option>Universitario</option></select></div>
+                        <div class="form-group"><label>Observaciones</label><textarea rows="3"></textarea></div>
+                    </div>
+                </div>
+
+                <div class="employee-tab-panel" data-panel="laborales">
+                    <div class="form-grid">
+                        <div class="form-group"><label>Tipo de contrato</label><select><option>Indefinido</option><option>Fijo</option><option>Prestación de servicios</option></select></div>
+                        <div class="form-group"><label>Tipo de liquidación</label><select><option>Básico</option><option>Integral</option></select></div>
+                        <div class="form-group"><label>Tipo de cuenta bancaria</label><select><option>Ninguno</option><option>Ahorros</option><option>Corriente</option></select></div>
+                        <div class="form-group"><label>Riesgo laboral</label><select><option>Ninguno</option><option>I</option><option>II</option><option>III</option><option>IV</option><option>V</option></select></div>
+                        <div class="form-group"><label>Horas por día</label><input type="number" min="0" step="0.5" value="8"></div>
+                        <div class="form-group"><label>Ciudad donde labora</label><input type="text" value="Barranquilla"></div>
+                    </div>
+                </div>
+
+                <div class="employee-tab-panel" data-panel="novedades">
+                    <div class="novedades-heading"><strong>Detalle de novedades</strong><span>Se cargarán desde Nómina y Liquidaciones</span></div>
+                    <div class="table-container">
+                        <table class="novedades-table">
+                            <thead><tr><th>Tipo Novedad</th><th>Concepto</th><th>Fecha inicio</th><th>Días</th><th>Fecha fin</th><th>Detalle</th></tr></thead>
+                            <tbody><tr><td>Ingreso</td><td>0009</td><td>24/02/2025</td><td>4</td><td>28/02/2025</td><td>Contrato a término indefinido</td></tr><tr><td>Incapacidad EGM</td><td>2602</td><td>12/06/2025</td><td>2</td><td>13/06/2025</td><td>Infección viral, no especificada</td></tr><tr><td>Sueldo</td><td>1001</td><td>01/01/2026</td><td>1</td><td>01/01/2026</td><td>Actualización de sueldo</td></tr></tbody>
+                        </table>
+                    </div>
+                </div>
 
                 <div class="form-buttons">
-
-                    <button type="submit">
-                        Guardar Empleado
-                    </button>
-
+                    <button type="submit">Guardar Empleado</button>
                 </div>
 
             </form>

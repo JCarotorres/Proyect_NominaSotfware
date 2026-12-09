@@ -8,6 +8,8 @@ const modal = document.getElementById('empleadoModal');
 const closeModal = document.querySelector('.close-modal');
 const form = document.getElementById('empleadoForm');
 const modalTitle = modal.querySelector('.modal-header h2');
+const tabButtons = modal.querySelectorAll('.tab-button');
+const tabPanels = modal.querySelectorAll('.employee-tab-panel');
 
 let empleados = [];
 let editandoId = null;
@@ -96,6 +98,14 @@ function cerrarModal() {
   modalTitle.textContent = 'Nuevo Empleado';
   delete form.dataset.editandoDocumento;
 }
+
+tabButtons.forEach((button) => {
+  button.addEventListener('click', () => {
+    const tab = button.dataset.tab;
+    tabButtons.forEach((item) => item.classList.toggle('active', item === button));
+    tabPanels.forEach((panel) => panel.classList.toggle('active', panel.dataset.panel === tab));
+  });
+});
 
 btnNuevo.addEventListener('click', abrirModal);
 closeModal.addEventListener('click', cerrarModal);

@@ -468,6 +468,82 @@ body {
     transform: scale(1.15);
 }
 
+/* ---------- Employee detail tabs ---------- */
+
+.employee-tabs {
+    display: flex;
+    gap: 4px;
+    border-bottom: 1px solid #d1d5db;
+    margin-bottom: 18px;
+    overflow-x: auto;
+}
+
+.tab-button {
+    background: #f3f4f6;
+    border: 1px solid #d1d5db;
+    border-bottom: none;
+    color: #4b5563;
+    padding: 10px 16px;
+    border-radius: 6px 6px 0 0;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.tab-button.active {
+    background: #1687c7;
+    border-color: #1687c7;
+    color: white;
+    font-weight: bold;
+}
+
+.employee-tab-panel {
+    display: none;
+}
+
+.employee-tab-panel.active {
+    display: block;
+}
+
+.employee-tab-panel textarea {
+    resize: vertical;
+}
+
+.novedades-heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 12px;
+    color: #374151;
+}
+
+.novedades-heading span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.novedades-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    min-width: 680px;
+}
+
+.novedades-table th,
+.novedades-table td {
+    padding: 9px 10px;
+    border: 1px solid #d1d5db;
+    text-align: left;
+}
+
+.novedades-table th {
+    background: #1687c7;
+    color: white;
+}
+
+.novedades-table tr:nth-child(even) {
+    background: #fffbd1;
+}
+
 /* ---------- Form ---------- */
 
 .form-grid {
