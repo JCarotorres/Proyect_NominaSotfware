@@ -4,102 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sistema de Nómina</title>
-
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            display: flex;
-            min-height: 100vh;
-            background-color: #f4f6f9;
-        }
-
-        .sidebar {
-            width: 240px;
-            background-color: #1f2937;
-            color: white;
-            padding: 20px;
-        }
-
-        .sidebar h2 {
-            margin-bottom: 30px;
-            text-align: center;
-        }
-
-        .sidebar ul {
-            list-style: none;
-        }
-
-        .sidebar ul li {
-            margin-bottom: 10px;
-        }
-
-        .sidebar ul li a {
-            display: block;
-            color: white;
-            text-decoration: none;
-            padding: 12px;
-            border-radius: 6px;
-            transition: 0.3s;
-        }
-
-        .sidebar ul li a:hover {
-            background-color: #374151;
-        }
-
-        .main {
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .header {
-            background: white;
-            padding: 15px 25px;
-            box-shadow: 0 2px 5px rgba(0,0,0,.1);
-        }
-
-        .content {
-            padding: 25px;
-        }
-
-        .card {
-            background: white;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,.08);
-        }
-
-        .dashboard {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-            margin-top: 20px;
-        }
-
-        .stat {
-            background: #ffffff;
-            padding: 20px;
-            border-radius: 10px;
-            box-shadow: 0 2px 5px rgba(0,0,0,.08);
-        }
-
-        .stat h3 {
-            color: #6b7280;
-            margin-bottom: 10px;
-        }
-
-        .stat p {
-            font-size: 24px;
-            font-weight: bold;
-            color: #111827;
-        }
-    </style>
+    <link rel="stylesheet" href="CSS.css">
   <meta property="og:image" content="https://bolt.new/static/og_default.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
@@ -110,7 +15,7 @@
         <h2>Nómina App</h2>
 
         <ul>
-            <li><a href="#">Dashboard</a></li>
+            <li><a href="#" class="active">Dashboard</a></li>
             <li><a href="#">Empleados</a></li>
             <li><a href="#">Nómina</a></li>
             <li><a href="#">Liquidaciones</a></li>
